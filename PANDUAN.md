@@ -30,6 +30,36 @@ file; import ulang periode yang sama mengganti data lama.
 - **Layer & Brief**, **Sampel & Kerja Sama**, **Keputusan**: kelola kreator.
 - **Laporan**: simpan PDF, Excel, atau PowerPoint untuk toko & periode yang dipilih.
 - **Riwayat Aktivitas** (owner): siapa mengubah apa dan kapan.
+- **Format file berubah**: bila TikTok mengganti nama kolom, file ditahan di Import Data. Owner klik
+  **Cocokkan**, pilih kolom baru (usulan sudah terisi), lalu **Simpan & import ulang**.
+
+## 5a. Tim AI (owner)
+1. **Tim AI › Pengaturan AI**: pilih Claude, Gemini, atau OpenAI, tempel kunci API Anda, atur batas
+   panggilan per bulan, **Simpan & tes**.
+2. Pilih agen lalu tanya. Angka diambil dari aplikasi. Tombol **ⓘ / Lihat tugas** di kartu agen
+   menampilkan cara kerja lengkap, data yang dibaca, dan perubahan yang bisa diusulkan.
+
+   | Agen | Jabatan | Tugas | Bisa mengusulkan |
+   |---|---|---|---|
+   | **Raka** | Analis Data Affiliate | Diagnosa toko (3 angka utama, saluran, GMV segar, kelompok kreator); siapa yang winning: kreator, video, produk; 3 langkah prioritas | — (hanya membaca) |
+   | **Sinta** | Manajer Kreator | Saran layer Cold/Warm/Hot, keputusan per kreator dari 4 KPI (scale, pertahankan, treatment, naikkan komisi, kontrak, cut), ROI sampel & KOL, sampel terlambat | Atur layer, catat keputusan, akad / status sampel |
+   | **Bima** | Strategis Konten | Brief & SOW per layer, timeline H+2/H+4/H+6, rasio video dengan/tanpa keranjang kuning, ide konten dari video winning | — (hanya membaca) |
+   | **Laras** | Penyusun Laporan | Ringkasan & kesimpulan laporan mingguan/bulanan, membuat file PDF / Excel / PowerPoint | Buat laporan |
+   | **Dodi** | Penjaga Format Data | Memeriksa peringatan data, file yang formatnya berubah, usul pencocokan kolom, cek silang angka setelah import | Cocokkan kolom |
+
+   Semua usulan perubahan muncul sebagai kartu persetujuan; tidak ada yang jalan tanpa Anda.
+3. Bila agen ingin mengubah data (layer, keputusan, akad, laporan), muncul kartu persetujuan:
+   centang yang disetujui → **Setujui yang dicentang**.
+4. **Claude Skills**: unduh zip, unggah tiap file di folder `satuan` ke Claude (butuh MCP terpasang).
+
+## 5b. MCP & Cloudflare (owner)
+1. Buat token di dash.cloudflare.com: My Profile › API Tokens › Create Token › template
+   "Edit Cloudflare Workers", tambah izin Account › D1 › Edit.
+2. **MCP & Cloudflare** › tempel token › **Hubungkan** (Worker, D1, dan KV dibuat di akun Anda).
+3. **Buat alamat MCP** › salin › pasang di Claude (Settings › Connectors › Add custom connector)
+   atau ChatGPT (Developer mode). Alamat ini rahasia; **Ganti kode** bila bocor.
+4. Perintah dari Claude/ChatGPT diterapkan saat aplikasi terbuka; hasilnya ada di kartu
+   **Perintah dari AI**.
 
 ## 6. Update
 Aplikasi memeriksa versi baru otomatis. Bila ada, muncul banner hijau → **Lihat & pasang** →

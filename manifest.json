@@ -1,0 +1,11 @@
+{
+  "publishedAt": "2026-12-18T05:18:39.648977Z",
+  "app": {
+    "version": "0.3.0",
+    "build": 3,
+    "url": "https://github.com/judienmz/rekapin-affiliate-releases/releases/download/v0.3.0/Rekapin-Affiliate-Setup-0.3.0.exe",
+    "sha256": "f9f57114e7b61b3e07e1231c9e3fcebb114fded4e355fc7dfbad5860ccb638d6",
+    "size": 14193746,
+    "notes": "Rilis pertama: import data TikTok, analitik kreator/video/produk, Layer & Brief, Sampel & Kerja Sama, Keputusan, login Owner/Tim, backup + kunci pemulihan, Laporan PDF/Excel/PowerPoint."
+  }
+}

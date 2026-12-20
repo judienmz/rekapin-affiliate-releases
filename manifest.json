@@ -1,11 +1,11 @@
 {
-  "publishedAt": "2026-12-18T06:22:36.710076Z",
+  "publishedAt": "2026-12-20T12:19:02.848551Z",
   "app": {
-    "version": "0.5.0",
-    "build": 5,
-    "url": "https://github.com/judienmz/rekapin-affiliate-releases/releases/download/v0.5.0/Rekapin-Affiliate-Setup-0.5.0.exe",
-    "sha256": "c63350d2b03e0a3957cee08f4ade930b2c870d0d79ee7d2df6d9e21ee6e492e3",
-    "size": 14487954,
-    "notes": "Fase 4–5: MCP & Cloudflare (hubungkan ke Claude/ChatGPT lewat Worker di akun Cloudflare sendiri), Tim AI di aplikasi (Raka, Sinta, Bima, Laras, Dodi; kunci AI sendiri; perubahan data lewat persetujuan owner), ekspor Claude Skills, dan deteksi format file TikTok yang berubah + pencocokan kolom."
+    "version": "0.5.1",
+    "build": 6,
+    "url": "https://github.com/judienmz/rekapin-affiliate-releases/releases/download/v0.5.1/Rekapin-Affiliate-Setup-0.5.1.exe",
+    "sha256": "518e00b2132190f85dc866f333030feca83b4d0f10b005e143bf4575717c3019",
+    "size": 14527763,
+    "notes": "Perbaikan: popup detail kreator, detail produk, Pengaturan AI, dan Cocokkan kolom tidak lagi kosong. Baru: panduan dan daftar langkah di Import Data, tab Segmen kreator, jendela pilih produk dengan pencarian, tombol buka profil TikTok kreator, dan halaman Laporan yang lebih jelas. Brief kini memakai jumlah video dari akad."
   }
 }

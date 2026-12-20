@@ -24,10 +24,17 @@ Menu **Toko & Produk** → tambah toko. Lalu **Import Data** → tarik file expo
 Center (daftar kreator, metrik utama, video, per produk, sampel, katalog). Periode dibaca dari nama
 file; import ulang periode yang sama mengganti data lama.
 
+Baru pertama kali? Klik **Panduan** di halaman Import Data: langkah demi langkah dari memilih bulan
+sampai menarik file. Panel **Langkah import** di kanan tercentang sendiri per bulan. File untuk mulai:
+1. **Daftar Kreator** (tiap bulan), 2. **Semua Video** bulan yang sama, tanpa filter tanggal posting,
+3. **Katalog Produk** (cukup sekali). File lain opsional.
+
 ## 5. Pakai sehari-hari
 - **Beranda**: GMV, batal/retur, kreator aktif, fresh GMV, tren, peringatan.
-- **Kreator / Video / Produk**: detail dan peringkat.
-- **Layer & Brief**, **Sampel & Kerja Sama**, **Keputusan**: kelola kreator.
+- **Kreator / Video / Produk**: detail dan peringkat. Klik nama untuk detail; ikon panah di samping
+  username membuka profil TikTok kreator di browser. Tab **Segmen kreator** mengelompokkan kreator.
+- **Layer & Brief**, **Sampel & Kerja Sama**, **Keputusan**: kelola kreator. Kirim brief: buat akad →
+  tombol titik tiga di baris akad → **Salin brief** → tempel ke chat TikTok / WhatsApp kreator.
 - **Laporan**: simpan PDF, Excel, atau PowerPoint untuk toko & periode yang dipilih.
 - **Riwayat Aktivitas** (owner): siapa mengubah apa dan kapan.
 - **Format file berubah**: bila TikTok mengganti nama kolom, file ditahan di Import Data. Owner klik

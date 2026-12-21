@@ -43,6 +43,8 @@ sampai menarik file. Panel **Langkah import** di kanan tercentang sendiri per bu
 - **Layer & Brief**, **Sampel & Kerja Sama**, **Keputusan**: kelola kreator. Kirim brief: buat akad →
   tombol titik tiga di baris akad → **Salin brief** → tempel ke chat TikTok / WhatsApp kreator.
 - **Laporan**: simpan PDF, Excel, atau PowerPoint untuk toko & periode yang dipilih.
+- **Ekspor PDF** di jendela detail kreator dan produk: laporan satu kreator (versi *Internal* atau *Untuk kreator*) atau satu produk.
+  Yang dikirim ke kreator hanya versi *Untuk kreator*: tanpa refund, biaya, ROI, keputusan, atau data toko dan kreator lain.
 - **Riwayat Aktivitas** (owner): siapa mengubah apa dan kapan.
 - **Format file berubah**: bila TikTok mengganti nama kolom, file ditahan di Import Data. Owner klik
   **Cocokkan**, pilih kolom baru (usulan sudah terisi), lalu **Simpan & import ulang**.

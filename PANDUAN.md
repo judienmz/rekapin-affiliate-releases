@@ -21,13 +21,20 @@ lihat analitik, atur layer, catat akad & sampel; tidak melihat HPP, fee, ROI, da
 
 ## 4. Import data TikTok
 Menu **Toko & Produk** → tambah toko. Lalu **Import Data** → tarik file export dari TikTok Seller
-Center (daftar kreator, metrik utama, video, per produk, sampel, katalog). Periode dibaca dari nama
-file; import ulang periode yang sama mengganti data lama.
+Center. Periode dibaca dari nama file; import ulang periode yang sama mengganti data lama.
+
+**Rutinitas tiap awal bulan** (data bulan lalu, satu bulan penuh, rentang sama untuk semua file):
+| Dari mana | File | Kapan |
+|---|---|---|
+| Affiliate Center → Analitik → **Performa** | **Kreator** dan **Video** (wajib), **Produk** dan **LIVE** (pelengkap) | Tiap bulan |
+| Affiliate Center → Analitik → **Sampel** | Metrik utama, Kreator, Produk | Tiap bulan, kalau kirim sampel |
+| Seller Center → Produk → **Edit massal** | Katalog Produk (.zip) | Sekali, ulangi kalau ada produk baru |
+
+Opsional: **Daftar Kreator** lama (Analitik → Kreator) untuk jumlah pengikut dan rupiah batal/retur yang
+asli. Tanpa file itu, persen batal/retur dihitung dari jumlah produk dan rupiahnya perkiraan.
 
 Baru pertama kali? Klik **Panduan** di halaman Import Data: langkah demi langkah dari memilih bulan
-sampai menarik file. Panel **Langkah import** di kanan tercentang sendiri per bulan. File untuk mulai:
-1. **Daftar Kreator** (tiap bulan), 2. **Semua Video** bulan yang sama, tanpa filter tanggal posting,
-3. **Katalog Produk** (cukup sekali). File lain opsional.
+sampai menarik file. Panel **Langkah import** di kanan tercentang sendiri per bulan.
 
 ## 5. Pakai sehari-hari
 - **Beranda**: GMV, batal/retur, kreator aktif, fresh GMV, tren, peringatan.

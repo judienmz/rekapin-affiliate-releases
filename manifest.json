@@ -1,11 +1,11 @@
 {
-  "publishedAt": "2026-12-21T13:07:19.273232Z",
+  "publishedAt": "2026-12-21T13:42:08.358332Z",
   "app": {
-    "version": "0.5.2",
-    "build": 7,
-    "url": "https://github.com/judienmz/rekapin-affiliate-releases/releases/download/v0.5.2/Rekapin-Affiliate-Setup-0.5.2.exe",
-    "sha256": "285d63a721fe9106c6ca8a1e1ac16c3e452f4000e161af092c593f9f9f1a78eb",
-    "size": 14548446,
-    "notes": "Import bulanan cukup dari Analitik > Performa (Kreator, Video, Produk, LIVE). Detail kreator dan produk terisi dari file yang sama, ada tab LIVE, dan total semua saluran per produk. Batal/retur dihitung dari jumlah produk. MCP dan Tim AI mendapat data LIVE, produk per kreator, dan sampel. Pengguna MCP: klik Perbarui Worker di MCP & Cloudflare."
+    "version": "0.5.3",
+    "build": 8,
+    "url": "https://github.com/judienmz/rekapin-affiliate-releases/releases/download/v0.5.3/Rekapin-Affiliate-Setup-0.5.3.exe",
+    "sha256": "ba6a0a43749146b47d512a5446c64756ec4b146262e9b167389e8edd0abe57f8",
+    "size": 14583691,
+    "notes": "Ekspor PDF per kreator (versi internal atau untuk dikirim ke kreator) dan per produk dari jendela detail. Laporan PDF lebih enak dibaca: kesimpulan berupa kartu dan diagram tren GMV per bulan."
   }
 }

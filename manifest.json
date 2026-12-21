@@ -1,11 +1,11 @@
 {
-  "publishedAt": "2026-12-20T12:19:02.848551Z",
+  "publishedAt": "2026-12-21T13:07:19.273232Z",
   "app": {
-    "version": "0.5.1",
-    "build": 6,
-    "url": "https://github.com/judienmz/rekapin-affiliate-releases/releases/download/v0.5.1/Rekapin-Affiliate-Setup-0.5.1.exe",
-    "sha256": "518e00b2132190f85dc866f333030feca83b4d0f10b005e143bf4575717c3019",
-    "size": 14527763,
-    "notes": "Perbaikan: popup detail kreator, detail produk, Pengaturan AI, dan Cocokkan kolom tidak lagi kosong. Baru: panduan dan daftar langkah di Import Data, tab Segmen kreator, jendela pilih produk dengan pencarian, tombol buka profil TikTok kreator, dan halaman Laporan yang lebih jelas. Brief kini memakai jumlah video dari akad."
+    "version": "0.5.2",
+    "build": 7,
+    "url": "https://github.com/judienmz/rekapin-affiliate-releases/releases/download/v0.5.2/Rekapin-Affiliate-Setup-0.5.2.exe",
+    "sha256": "285d63a721fe9106c6ca8a1e1ac16c3e452f4000e161af092c593f9f9f1a78eb",
+    "size": 14548446,
+    "notes": "Import bulanan cukup dari Analitik > Performa (Kreator, Video, Produk, LIVE). Detail kreator dan produk terisi dari file yang sama, ada tab LIVE, dan total semua saluran per produk. Batal/retur dihitung dari jumlah produk. MCP dan Tim AI mendapat data LIVE, produk per kreator, dan sampel. Pengguna MCP: klik Perbarui Worker di MCP & Cloudflare."
   }
 }
